@@ -20,7 +20,8 @@ window.PortfolioData.profile = {
     { name: "GitHub", url: "https://github.com/nilum2002", icon: "github" },
     { name: "LinkedIn", url: "https://linkedin.com/", icon: "linkedin" },
     { name: "Medium", url: "https://medium.com/@sachithyanilum", icon: "medium" },
-    { name: "Email", url: "mailto:nilumm.23@cse.mrt.ac.lk", icon: "mail" }
+    { name: "Email", url: "mailto:nilumm.23@cse.mrt.ac.lk", icon: "mail" },
+    { name: "Telegram", url: "https://t.me/nilum_helpdesk_bot", icon: "telegram" }
   ],
   stats: [
     // { num: "8", label: "Papers" },
