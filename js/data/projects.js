@@ -1,6 +1,16 @@
 window.PortfolioData = window.PortfolioData || {};
 
 window.PortfolioData.projects = [
+   {
+    id: "P-10",
+    title: "SimToReal",
+    status: "2026 Dec - Ongoiing",
+    desc: "SimToReal Framework for 2 DOF robot, where the policy trained on Simulation and zero shot apply on Real world",
+    stack: ["MuJoco", "PPO/Stable-Baselines3", "ESP32-C3"],
+    links: [
+      { label: "Code", url: ""}
+    ]
+  },
   {
     id: "P-09",
     title: "Proactive Nav System for 2D LiDAR based Mobile Robots",
